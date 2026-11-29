@@ -1,4 +1,5 @@
 cask "bar-metal4" do
+  disable! date: "2026-11-28", because: "is temporarily paused during release review"
   version "1.11.7"
   sha256 "6b57c99fb4707baf21eda5f7d14f4769421b107c9858c9dc7028fb5ffd901ea0"
 
