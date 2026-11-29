@@ -1,4 +1,5 @@
 class BarMetal4Content < Formula
+  disable! date: "2026-11-28", because: "is temporarily paused while the compatible content distribution is reviewed"
   desc "Pinned game content and test map for the experimental BAR Metal4 app"
   homepage "https://github.com/yeojuny/BAR-Metal4"
   url "https://github.com/yeojuny/BAR-Metal4/releases/download/app-2026.10.23.1/BAR-Metal4-content-2026.10.23.1.tar.gz"
