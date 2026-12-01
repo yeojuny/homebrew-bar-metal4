@@ -1,6 +1,6 @@
 cask "bar-metal4" do
-  version "1.11.8"
-  sha256 "cba28c13e32dd991f6d838d10a30948b012dfb22f2915f9297e988051f889453"
+  version "1.11.81"
+  sha256 "3118ade469c83bb6d243016562fac30f09645619a7b814b57d69c81337bfe2fb"
 
   url "https://github.com/yeojuny/BAR-Metal4/releases/download/v#{version}/BAR-Metal4-#{version}-arm64.zip"
   name "BAR Metal4"
@@ -20,6 +20,6 @@ cask "bar-metal4" do
     Allow at least 10 GB free and a stable internet connection. Preparation can take
     several minutes; maps are downloaded in the lobby.
     Ad-hoc signed; approve in Privacy & Security if blocked.
-    Experimental single-player test build; long-match and iMac validation are pending.
+    Experimental single-player test build; iMac and high-resolution display validation are pending.
   EOS
 end
