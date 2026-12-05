@@ -13,6 +13,6 @@ open "/Applications/BAR Metal4.app"
 
 Already installed? Run `brew update` and `brew upgrade --cask yeojuny/bar-metal4/bar-metal4`.
 
-[Release and downloads](https://github.com/yeojuny/BAR-Metal4/releases/tag/v1.11.7) · [Installation and verification](https://github.com/yeojuny/BAR-Metal4/blob/v1.11.7/docs/releases/v1.11.7/README.md) · [Licenses and provenance](https://github.com/yeojuny/BAR-Metal4/blob/v1.11.7/NOTICE.md)
+[Release and downloads](https://github.com/yeojuny/BAR-Metal4/releases/tag/v1.12.2) · [Changelog and verification](https://github.com/yeojuny/BAR-Metal4/blob/v1.12.2/docs/RELEASE-1.12.2.md) · [Licenses and provenance](https://github.com/yeojuny/BAR-Metal4/blob/v1.12.2/NOTICE.md)
 
-The v1.11.7 engine defaults to PREPARE with CAP2 with diagnostics and Metal Validation off. [Changes and validation limits](https://github.com/yeojuny/BAR-Metal4/blob/v1.11.7/docs/releases/v1.11.7/README.md).
+This cask installs the 1.12.2 single-player pre-release. It includes maintenance and compatibility fixes; the experimental sharp UI and I-panel changes are not included.
