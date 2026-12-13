@@ -13,6 +13,6 @@ open "/Applications/BAR Metal4.app"
 
 Already installed? Run `brew update` and `brew upgrade --cask yeojuny/bar-metal4/bar-metal4`.
 
-[Release and downloads](https://github.com/yeojuny/BAR-Metal4/releases/tag/v1.12.22) · [Changelog and verification](https://github.com/yeojuny/BAR-Metal4/blob/v1.12.22/docs/RELEASE-1.12.22.md) · [Licenses and provenance](https://github.com/yeojuny/BAR-Metal4/blob/v1.12.22/NOTICE.md)
+[1.12.42 release notes and downloads](https://github.com/yeojuny/BAR-Metal4/releases/tag/v1.12.42) · [Release history](https://github.com/yeojuny/BAR-Metal4/releases) · [Licenses and provenance](https://github.com/yeojuny/BAR-Metal4/blob/v1.12.42/NOTICE.md)
 
-This cask installs the 1.12.22 single-player pre-release. It includes verified lobby, content-path and native resource-handling fixes. The experimental sharp UI and compiler-tuning changes are not included. Homebrew replaces the app bundle; it does not delete BAR game data.
+This cask installs the experimental single-player prerelease pinned in [the cask](Casks/bar-metal4.rb). The experimental sharp UI and compiler-tuning changes are not included. Homebrew replaces the app bundle; it does not delete BAR game data.
