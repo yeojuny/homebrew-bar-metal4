@@ -1,6 +1,6 @@
 cask "bar-metal4" do
-  version "1.12.42"
-  sha256 "0e0872c79148627c8e7ada346d7f075c52ffd9af33c4158f11910e258802a11a"
+  version "1.12.43"
+  sha256 "4f228cc62f3dc60a95920879da1fe1669bd23d9a67c4ba68856c7b54a808c845"
 
   url "https://github.com/yeojuny/BAR-Metal4/releases/download/v#{version}/BAR-Metal4-#{version}-arm64.zip"
   name "BAR Metal4"
