@@ -13,6 +13,6 @@ open "/Applications/BAR Metal4.app"
 
 Already installed? Run `brew update` and `brew upgrade --cask yeojuny/bar-metal4/bar-metal4`.
 
-[1.12.91 release notes and downloads](https://github.com/yeojuny/BAR-Metal4/releases/tag/v1.12.91) · [Release history](https://github.com/yeojuny/BAR-Metal4/releases) · [Licenses and provenance](https://github.com/yeojuny/BAR-Metal4/blob/v1.12.91/NOTICE.md)
+[1.12.92 release notes and downloads](https://github.com/yeojuny/BAR-Metal4/releases/tag/v1.12.92) · [Release history](https://github.com/yeojuny/BAR-Metal4/releases) · [Licenses and provenance](https://github.com/yeojuny/BAR-Metal4/blob/v1.12.92/NOTICE.md)
 
-The current Homebrew release is **1.12.91**. Its download and checksum are pinned in [the cask](Casks/bar-metal4.rb). Homebrew replaces the app bundle; it does not delete BAR game data.
+The current Homebrew release is **1.12.92**. Its download and checksum are pinned in [the cask](Casks/bar-metal4.rb). Homebrew replaces the app bundle; it does not delete BAR game data.
