@@ -1,6 +1,6 @@
 cask "bar-metal4" do
-  version "1.12.94"
-  sha256 "14df362aea7879d09f6c67a69880f654ce8f7e9873f5d1b5939726d38d50e2db"
+  version "1.12.95"
+  sha256 "333f86296a5ea771198c6978681bf010c6d24877e3264161a5217126fb389c1e"
 
   url "https://github.com/yeojuny/BAR-Metal4/releases/download/v#{version}/BAR-Metal4-#{version}-arm64.zip"
   name "BAR Metal4"
@@ -21,5 +21,7 @@ cask "bar-metal4" do
     several minutes; maps are downloaded in the lobby.
     Ad-hoc signed; approve in Privacy & Security if blocked.
     Experimental single-player test build; iMac and high-resolution display validation are pending.
+    Default Auto retains .94 hardware gating. See release notes for explicit
+    experimental95 opt-in on Apple M1 Ultra or M4 Pro.
   EOS
 end
